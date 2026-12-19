@@ -2,7 +2,7 @@
 
 The full code from the Elite Dev News video **DuckDB + PostgreSQL**.
 
-Video: {{VIDEO_URL}}
+Video: https://youtu.be/guHAYD4C6nE
 
 DuckDB's `postgres` extension lets you attach a running PostgreSQL database and query it with plain SQL from
 the DuckDB CLI or Python. Nothing is installed on the Postgres server. This repo is a small online shop
@@ -66,7 +66,13 @@ If you change `PG_PORT`, change `PORT 5438` in the queries too (`report.py` read
 
 | Chapter | File |
 | --- | --- |
-| {{CHAPTERS_TABLE}} | |
+| 0:00 Intro | `queries/03-postgres-only.sql`, `queries/03-pushdown.sql` (median), `queries/05-big-scan.sql` |
+| 1:19 Connect safely (ATTACH, secret, READ_ONLY) | `compose.yaml`, `sql/01-schema.sql`, `sql/02-seed.sql`, `queries/01-connect.sql`, `queries/02-forgot-type.sql` |
+| 3:36 Who runs your query (pushdown) | `queries/03-pushdown.sql`, `queries/03b-pushdown-off.sql` |
+| 5:25 Where DuckDB wins (median, CSV join, Parquet) | `queries/03-pushdown.sql`, `data/ad_spend.csv`, `queries/04-parquet.sql` |
+| 7:50 What it costs Postgres (connections, VACUUM, timeouts) | `queries/05-*.sql`, `queries/06-vacuum.sql`, `sql/03-analyst-role.sql`, `queries/07-analyst-role.sql` |
+| 11:21 Type traps and write-back | `queries/08-type-traps.sql`, `queries/09-write-back.sql`, `queries/10-schema-cache.sql`, `queries/10b-named-column.sql` |
+| 13:45 From Python | `python/report.py` |
 
 ## Files
 
