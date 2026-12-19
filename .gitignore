@@ -1,0 +1,7 @@
+.env
+*.parquet
+*.duckdb
+*.duckdb.wal
+# the file DuckDB creates when you forget TYPE postgres (chapter 02)
+host=*
+__pycache__/
